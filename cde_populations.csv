@@ -865,7 +865,6 @@ CA0130300,Calipatria Police Department,CA,6443
 CA0280100,Calistoga Police Department,CA,4973
 CA0560100,Camarillo Police Department,CA,69673
 CA0430200,Campbell Police Department,CA,42679
-CA033410X,Canyon Lake Police Department,CA,11180
 CA0440100,Capitola Police Department,CA,9404
 CA0370100,Carlsbad Police Department,CA,113239
 CA0270100,Carmel Police Department,CA,3103
@@ -2689,7 +2688,7 @@ IA0370100,Jefferson Police Department,IA,4141
 IA0520000,Johnson County Sheriff's Office,IA,35958
 IA0770700,Johnston Police Department,IA,25287
 IA0530000,Jones County Sheriff's Office,IA,11070
-IA0540000,Keokuk County Sheriff's Office,IA,9767
+IA0540000,Keokuk County Sheriff's Office,IA,7800
 IA0560200,Keokuk Police Department,IA,9357
 IA0630100,Knoxville Police Department,IA,7407
 IA0550000,Kossuth County Sheriff's Office,IA,8934
@@ -2776,6 +2775,7 @@ IA0970200,Sergeant Bluff Police Department,IA,5420
 IA0830000,Shelby County Sheriff's Office,IA,11785
 IA0710300,Sheldon Police Department,IA,5605
 IA0730200,Shenandoah Police Department,IA,4868
+IA0540100,Sigourney Police Department,IA,1967
 IA0840500,Sioux Center Police Department,IA,8786
 IA0970100,Sioux City Police Department,IA,87125
 IA0840000,Sioux County Sheriff's Office,IA,14244
@@ -2787,10 +2787,9 @@ IA0110100,Storm Lake Police Department,IA,11721
 IA0850300,Story City Police Department,IA,3462
 IA0850000,Story County Sheriff's Office,IA,17848
 IA0860000,Tama County Sheriff's Office,IA,9965
-IA0860200,Tama Police Department,IA,2976
 IA0870000,Taylor County Sheriff's Office,IA,5787
 IA0160100,Tipton Police Department,IA,3034
-IA0860100,Toledo Police Department,IA,2375
+IA0860100,Toledo Police Department,IA,5351
 IA0880000,Union County Sheriff's Office,IA,4458
 IA0520600,University Heights Police Department,IA,1179
 IA0770400,Urbandale Police Department,IA,48321
@@ -6381,7 +6380,6 @@ MO0020000,Andrew County Sheriff's Office,MO,10515
 MO0470300,Annapolis Police Department,MO,244
 MO0930100,Appleton City Police Department,MO,1093
 MO0350900,Arbyrd Police Department,MO,385
-MO0470400,Arcadia Police Department,MO,605
 MO0190100,Archie Police Department,MO,1281
 MO0500700,Arnold Police Department,MO,21068
 MO0390100,Ash Grove Police Department,MO,1525
@@ -6429,7 +6427,7 @@ MO0950900,Brentwood Police Department,MO,8084
 MO0951000,Bridgeton Police Department,MO,11269
 MO0580100,Brookfield Police Department,MO,4114
 MO0210100,Brunswick Police Department,MO,796
-MO0110000,Buchanan County Sheriff's Office,MO,12500
+MO0110000,Buchanan County Sheriff's Office,MO,12274
 MO0580200,Bucklin Police Department,MO,413
 MO0480200,Buckner Police Department,MO,2881
 MO0300100,Buffalo Police Department,MO,3563
@@ -6469,7 +6467,7 @@ MO0210000,Chariton County Sheriff's Office,MO,4554
 MO0670100,Charleston Police Department,MO,4412
 MO0959A00,Chesterfield Police Department,MO,49345
 MO0590100,Chillicothe Police Department,MO,9246
-MO0220000,Christian County Sheriff's Office,MO,39482
+MO0220000,Christian County Sheriff's Office,MO,40470
 MO0230000,Clark County Sheriff's Office,MO,4640
 MO0951300,Clarkson Valley Police Department,MO,2544
 MO0350300,Clarkton Police Department,MO,938
@@ -6589,7 +6587,6 @@ MO0500800,Herculaneum Police Department,MO,5485
 MO0370200,Hermann Police Department,MO,2194
 MO0430000,Hickory County Sheriff's Office,MO,8890
 MO0540400,Higginsville Police Department,MO,4781
-MO0220800,Highlandville Police Department,MO,988
 MO0500400,Hillsboro Police Department,MO,3489
 MO0953900,Hillsdale Police Department,MO,1178
 MO0350800,Holcomb Police Department,MO,586
@@ -6607,7 +6604,7 @@ MO0880200,Huntsville Police Department,MO,1344
 MO0660200,Iberia Police Department,MO,724
 MO0480600,Independence Police Department,MO,121329
 MO1050700,Indian Point Police Department,MO,590
-MO0470000,Iron County Sheriff's Office,MO,5771
+MO0470000,Iron County Sheriff's Office,MO,6376
 MO0470100,Ironton Police Department,MO,1437
 MO0480000,Jackson County Sheriff's Office,MO,24568
 MO0160200,Jackson Police Department,MO,16050
