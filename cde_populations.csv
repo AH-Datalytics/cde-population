@@ -51,11 +51,10 @@ AL0440100,Athens Police Department,AL,34571
 AL0300100,Atmore Police Department,AL,8294
 AL0310100,Attalla Police Department,AL,5726
 AL0430100,Auburn Police Department,AL,85520
-AL0040000,Autauga County Sheriff's Office,AL,22249
-AL0040200,Autaugaville Police Department,AL,822
+AL0040000,Autauga County Sheriff's Office,AL,23071
 AL0060700,Baker Hill Police Department,AL,201
 AL0050000,Baldwin County Sheriff's Office,AL,115562
-AL0060000,Barbour County Sheriff's Office,AL,8035
+AL0060000,Barbour County Sheriff's Office,AL,10210
 AL0050100,Bay Minette Police Department,AL,8604
 AL0020600,Bayou La Batre Police Department,AL,2111
 AL0490700,Bear Creek Police Department,AL,1056
@@ -63,7 +62,7 @@ AL0320200,Berry Police Department,AL,1175
 AL0010100,Bessemer Police Department,AL,24850
 AL0070000,Bibb County Sheriff's Office,AL,12723
 AL0010200,Birmingham Police Department,AL,195393
-AL0080000,Blount County Sheriff's Office,AL,46598
+AL0080000,Blount County Sheriff's Office,AL,47412
 AL0080200,Blountsville Police Department,AL,1818
 AL0500400,Boaz Police Department,AL,10565
 AL0240200,Brantley Police Department,AL,796
@@ -100,8 +99,6 @@ AL0020400,Citronelle Police Department,AL,3928
 AL0140100,Clanton Police Department,AL,9351
 AL0160000,Clarke County Sheriff's Office,AL,12082
 AL0170000,Clay County Sheriff's Office,AL,9828
-AL0260900,Clayhatchee Police Department,AL,486
-AL0060200,Clayton Police Department,AL,2175
 AL0180000,Cleburne County Sheriff's Office,AL,12100
 AL0080300,Cleveland Police Department,AL,1267
 AL0060300,Clio Police Department,AL,1183
@@ -123,10 +120,10 @@ AL0240000,Crenshaw County Sheriff's Office,AL,9646
 AL0021200,Creola Police Department,AL,1982
 AL0281000,Crossville Police Department,AL,1829
 AL0600300,Cuba Police Department,AL,273
-AL0250000,Cullman County Sheriff's Office,AL,69683
+AL0250000,Cullman County Sheriff's Office,AL,73063
 AL0250100,Cullman Police Department,AL,20710
 AL0620200,Dadeville Police Department,AL,2899
-AL0260000,Dale County Sheriff's Office,AL,21286
+AL0260000,Dale County Sheriff's Office,AL,21772
 AL0260200,Daleville Police Department,AL,5026
 AL0270000,Dallas County Sheriff's Office,AL,18974
 AL0050800,Daphne Police Department,AL,31568
@@ -180,7 +177,6 @@ AL0220100,Goodwater Police Department,AL,1246
 AL0540200,Gordo Police Department,AL,1542
 AL0380300,Gordon Police Department,AL,303
 AL0500500,Grant Police Department,AL,1068
-AL0011600,Graysville Police Department,AL,1840
 AL0350000,Greene County Sheriff's Office,AL,4401
 AL0360100,Greensboro Police Department,AL,2181
 AL0100100,Greenville Police Department,AL,6892
@@ -193,7 +189,6 @@ AL0490400,Hackleburg Police Department,AL,1453
 AL0360000,Hale County Sheriff's Office,AL,10831
 AL0670200,Haleyville Police Department,AL,4306
 AL0490100,Hamilton Police Department,AL,6950
-AL0250200,Hanceville Police Department,AL,3380
 AL0590900,Harpersville Police Department,AL,2006
 AL0340300,Hartford Police Department,AL,2789
 AL0520200,Hartselle Police Department,AL,16361
@@ -219,7 +214,7 @@ AL0160100,Jackson Police Department,AL,4416
 AL0620700,Jacksons Gap Police Department,AL,749
 AL0110200,Jacksonville Police Department,AL,14741
 AL0640100,Jasper Police Department,AL,14569
-AL0010000,Jefferson County Sheriff's Office,AL,145845
+AL0010000,Jefferson County Sheriff's Office,AL,147685
 AL0140300,Jemison Police Department,AL,3098
 AL0410700,Killen Police Department,AL,1043
 AL0012900,Kimberly Police Department,AL,4811
@@ -363,7 +358,6 @@ AL0400100,Sulligent Police Department,AL,1798
 AL0640500,Sumiton Police Department,AL,2503
 AL0050900,Summerdale Police Department,AL,1641
 AL0600000,Sumter County Sheriff's Office,AL,5856
-AL0080600,Susan Moore Police Department,AL,814
 AL0480600,Sweet Water Police Department,AL,213
 AL0610100,Sylacauga Police Department,AL,12020
 AL0281200,Sylvania Police Department,AL,1830
@@ -6392,7 +6386,6 @@ MO0340100,Ava Police Department,MO,3259
 MO0950200,Ballwin Police Department,MO,30881
 MO0050000,Barry County Sheriff's Office,MO,22243
 MO0060000,Barton County Sheriff's Office,MO,6800
-MO0541100,Bates City Police Department,MO,233
 MO0070000,Bates County Sheriff's Office,MO,8999
 MO0390500,Battlefield Police Department,MO,6291
 MO0950500,Bel-Nor Police Department,MO,1348
@@ -6633,7 +6626,7 @@ MO0610200,La Plata Police Department,MO,1243
 MO0530000,Laclede County Sheriff's Office,MO,21172
 MO0040200,Laddonia Police Department,MO,509
 MO0954400,Ladue Police Department,MO,8927
-MO0540000,Lafayette County Sheriff's Office,MO,12841
+MO0540000,Lafayette County Sheriff's Office,MO,13074
 MO0541600,Lake Lafayette Police Department,MO,310
 MO0480700,Lake Lotawana Police Department,MO,2740
 MO0660300,Lake Ozark Police Department,MO,2244
@@ -6895,7 +6888,7 @@ MO0050700,Washburn Police Department,MO,418
 MO1110000,Washington County Sheriff's Office,MO,21077
 MO0360800,Washington Police Department,MO,15734
 MO0540700,Waverly Police Department,MO,822
-MO1120000,Wayne County Sheriff's Office,MO,8931
+MO1120000,Wayne County Sheriff's Office,MO,8660
 MO0850500,Waynesville Police Department,MO,5509
 MO0831500,Weatherby Lake Police Department,MO,2137
 MO0490600,Webb City Police Department,MO,13474
@@ -7707,7 +7700,7 @@ ND0080100,Bismarck Police Department,ND,78814
 ND0050000,Bottineau County Sheriff's Office,ND,6381
 ND0060000,Bowman County Sheriff's Office,ND,1453
 ND0060100,Bowman Police Department,ND,1404
-ND0070000,Burke County Sheriff's Office,ND,1767
+ND0070000,Burke County Sheriff's Office,ND,2140
 ND0080000,Burleigh County Sheriff's Office,ND,20658
 ND0510300,Burlington Police Department,ND,1346
 ND0160100,Carrington Police Department,ND,2004
@@ -7720,16 +7713,14 @@ ND0450100,Dickinson Police Department,ND,25670
 ND0120000,Divide County Sheriff's Office,ND,2099
 ND0340300,Drayton Police Department,ND,714
 ND0130000,Dunn County Sheriff's Office,ND,3100
-ND0400100,Dunseith Police Department,ND,597
 ND0140000,Eddy County Sheriff's Office,ND,2301
 ND0110100,Ellendale Police Department,ND,1135
-ND0180400,Emerado Police Department,ND,452
 ND0150000,Emmons County Sheriff's Office,ND,3182
 ND0090200,Fargo Police Department,ND,138990
 ND0160000,Foster County Sheriff's Office,ND,1296
 ND0170000,Golden Valley County Sheriff's Office,ND,1811
 ND0500100,Grafton Police Department,ND,3995
-ND0180000,Grand Forks County Sheriff's Office,ND,13292
+ND0180000,Grand Forks County Sheriff's Office,ND,13744
 ND0180100,Grand Forks Police Department,ND,60024
 ND0190000,Grant County Sheriff's Office,ND,2231
 ND0200000,Griggs County Sheriff's Office,ND,2204
@@ -7761,13 +7752,12 @@ ND0110200,Oakes Police Department,ND,1776
 ND0330000,Oliver County Sheriff's Office,ND,1882
 ND0340000,Pembina County Sheriff's Office,ND,4589
 ND0350000,Pierce County Sheriff's Office,ND,1411
-ND0070500,Powers Lake Police Department,ND,373
 ND0360000,Ramsey County Sheriff's Office,ND,4150
 ND0370000,Ransom County Sheriff's Office,ND,3382
 ND0530400,Ray Police Department,ND,759
 ND0380000,Renville County Sheriff's Office,ND,2395
 ND0390000,Richland County Sheriff's Office,ND,8510
-ND0400000,Rolette County Sheriff's Office,ND,9802
+ND0400000,Rolette County Sheriff's Office,ND,10399
 ND0400200,Rolla Police Department,ND,1143
 ND0350100,Rugby Police Department,ND,2403
 ND0410000,Sargent County Sheriff's Office,ND,3670
@@ -7779,14 +7769,13 @@ ND0450000,Stark County Sheriff's Office,ND,8009
 ND0460000,Steele County Sheriff's Office,ND,1757
 ND0220300,Steele Police Department,ND,653
 ND0470000,Stutsman County Sheriff's Office,ND,5713
-ND0510500,Surrey Police Department,ND,1456
 ND0530100,Tioga Police Department,ND,2170
 ND0480000,Towner County Sheriff's Office,ND,2025
 ND0490000,Traill County Sheriff's Office,ND,7974
 ND0020100,Valley City Police Department,ND,6580
 ND0390300,Wahpeton Police Department,ND,8142
 ND0500000,Walsh County Sheriff's Office,ND,6120
-ND0510000,Ward County Sheriff's Office,ND,16525
+ND0510000,Ward County Sheriff's Office,ND,17981
 ND0270100,Watford City Police Department,ND,6201
 ND0520000,Wells County Sheriff's Office,ND,2208
 ND0090300,West Fargo Police Department,ND,41577
@@ -9415,7 +9404,7 @@ OH0310500,Cheviot Police Department,OH,8613
 OH0710100,Chillicothe Police Department,OH,21702
 OHCIP0000,Cincinnati Police Department,OH,316260
 OH0650100,Circleville Police Department,OH,14556
-OH0120000,Clark County Sheriff's Office,OH,63872
+OH0120000,Clark County Sheriff's Office,OH,64278
 OH0620300,Clay Center Police Department,OH,245
 OH0572900,"Clay Township Police Department, Montgomery County",OH,4139
 OH0620900,"Clay Township Police Department, Ottawa County",OH,2527
@@ -9432,7 +9421,7 @@ OH0400300,Coalton Police Department,OH,444
 OH0502300,Coitsville Township Police Department,OH,1244
 OH0540400,Coldwater Police Department,OH,4719
 OH0314200,Colerain Township Police Department,OH,59366
-OH0150000,Columbiana County Sheriff's Office,OH,35500
+OH0150000,Columbiana County Sheriff's Office,OH,38685
 OH0150100,Columbiana Police Department,OH,6823
 OH0690400,Columbus Grove Police Department,OH,2117
 OHCOP0000,Columbus Police Department,OH,940106
@@ -9444,7 +9433,6 @@ OH0640400,Corning Police Department,OH,483
 OH0780800,Cortland Police Department,OH,7063
 OH0160000,Coshocton County Sheriff's Office,OH,34619
 OH0550600,Covington Police Department,OH,2639
-OH0501100,Craig Beach Police Department,OH,1061
 OH0170000,Crawford County Sheriff's Office,OH,14413
 OH0170200,Crestline Police Department,OH,4453
 OH0850700,Creston Police Department,OH,2146
@@ -9456,13 +9444,12 @@ OH0770300,Cuyahoga Falls Police Department,OH,50961
 OH0181600,Cuyahoga Heights Police Department,OH,552
 OH0850800,Dalton Police Department,OH,1926
 OH0420300,Danville Police Department,OH,1003
-OH0190000,Darke County Sheriff's Office,OH,32789
+OH0190000,Darke County Sheriff's Office,OH,33621
 OH0570200,Dayton Police Department,OH,136047
-OH0460400,De Graff Police Department,OH,1260
 OH0310700,Deer Park Police Department,OH,5441
 OH0200000,Defiance County Sheriff's Office,OH,18057
 OH0200100,Defiance Police Department,OH,17213
-OH0210000,Delaware County Sheriff's Office,OH,108438
+OH0210000,Delaware County Sheriff's Office,OH,109826
 OH0210100,Delaware Police Department,OH,47808
 OH0310800,Delhi Township Police Department,OH,28885
 OH0020200,Delphos Police Department,OH,7064
@@ -9636,7 +9623,7 @@ OH0230700,Lithopolis Police Department,OH,3059
 OH0151400,Liverpool Township Police Department,OH,3759
 OH0311900,Lockland Police Department,OH,3501
 OH0520800,Lodi Police Department,OH,2805
-OH0460000,Logan County Sheriff's Office,OH,25574
+OH0460000,Logan County Sheriff's Office,OH,26834
 OH0370100,Logan Police Department,OH,7104
 OH0490100,London Police Department,OH,10865
 OH0470000,Lorain County Sheriff's Office,OH,58325
@@ -9658,7 +9645,7 @@ OH0430500,Madison Police Department,OH,3422
 OH0253500,"Madison Township  Police Department, Franklin County",OH,19633
 OH0431800,"Madison Township Police Department, Lake County",OH,15028
 OH0763000,Magnolia Police Department,OH,1014
-OH0500000,Mahoning County Sheriff's Office,OH,16114
+OH0500000,Mahoning County Sheriff's Office,OH,17175
 OH0010100,Manchester Police Department,OH,1862
 OH0700100,Mansfield Police Department,OH,47610
 OH0670400,Mantua Police Department,OH,1017
@@ -9740,7 +9727,6 @@ OH0060700,New Knoxville Police Department,OH,903
 OH0572000,New Lebanon Police Department,OH,3815
 OH0640200,New Lexington Police Department,OH,4470
 OH0390100,New London Police Department,OH,2364
-OH0191100,New Madison Police Department,OH,832
 OH0090600,New Miami Police Department,OH,2292
 OH0501200,New Middletown Police Department,OH,1486
 OH0680700,New Paris Police Department,OH,1485
@@ -9900,7 +9886,6 @@ OH0120900,South Charleston Police Department,OH,1692
 OH0185000,South Euclid Police Department,OH,21236
 OH0440700,South Point Police Department,OH,3623
 OH0280600,South Russell Police Department,OH,3911
-OH0121100,South Vienna Police Department,OH,406
 OH0601000,South Zanesville Police Department,OH,1900
 OH0521000,Spencer Police Department,OH,697
 OH0020500,Spencerville Police Department,OH,2155
@@ -10680,7 +10665,7 @@ PA0100200,"Butler Township Police Department, Butler County",PA,16886
 PA0405600,"Butler Township Police Department, Luzerne County",PA,10306
 PA0543100,"Butler Township Police Department, Schuylkill County",PA,5855
 PA0062400,"Caernarvon Township Police Department, Berks County",PA,4651
-PA0630700,California Police Department,PA,4570
+PA0630700,California Police Department,PA,4981
 PA0102300,Callery Police Department,PA,343
 PA0151700,Caln Township Police Department,PA,15405
 PA0110000,Cambria  County Sheriff's Office,PA,0
@@ -11345,7 +11330,7 @@ PA0156700,Southern Chester County Regional Police Department,PA,15661
 PA0161600,Southern Clarion County Regional Police Department,PA,3141
 PA0674800,Southern Regional York County Police Department,PA,13830
 PA0652300,Southwest Greensburg Police Department,PA,2153
-PA0260400,"Southwest Regiona Police Departmentl, Fayette County",PA,1881
+PA0260400,"Southwest Regiona Police Departmentl, Fayette County",PA,1470
 PA0151100,Spring City Police Department,PA,4045
 PA0061800,"Spring Township Police Department, Berks County",PA,28958
 PA0140500,"Spring Township Police Department, Centre County",PA,8270
@@ -12444,7 +12429,7 @@ TX1680100,Colorado City Police Department,TX,3895
 TX0450000,Colorado County Sheriff's Office,TX,11823
 TX0450100,Columbus Police Department,TX,3976
 TX0460000,Comal County Sheriff's Office,TX,99619
-TX0470000,Comanche County Sheriff's Office,TX,7632
+TX0470000,Comanche County Sheriff's Office,TX,10038
 TX0470100,Comanche Police Department,TX,4449
 TX0310200,Combes Police Department,TX,3287
 TX1160200,Commerce Police Department,TX,9985
@@ -12489,7 +12474,6 @@ TX0580000,Dawson County Sheriff's Office,TX,3472
 TX1750200,Dawson Police Department,TX,820
 TX1460300,Dayton Police Department,TX,10106
 TX0190100,De Kalb Police Department,TX,1404
-TX0470200,De Leon Police Department,TX,2406
 TX0570800,DeSoto Police Department,TX,56851
 TX0590000,Deaf Smith County Sheriff's Office,TX,3565
 TX2490200,Decatur Police Department,TX,8727
@@ -13129,7 +13113,7 @@ TX0110300,Smithville Police Department,TX,4403
 TX2080100,Snyder Police Department,TX,11090
 TX0711600,Socorro Police Department,TX,39719
 TX0152300,Somerset Police Department,TX,1865
-TX2130000,Somervell County Sheriff's Office,TX,10292
+TX2130000,Somervell County Sheriff's Office,TX,7163
 TX0260200,Somerville Police Department,TX,1523
 TX2180100,Sonora Police Department,TX,2405
 TX1000300,Sour Lake Police Department,TX,1862
@@ -13720,7 +13704,7 @@ VT0140400,Windsor Police Department,VT,3516
 VT0020800,Winhall Police Department,VT,1159
 VT0040400,Winooski Police Department,VT,8454
 VT0140500,Woodstock Police Department,VT,3009
-WA0140100,Aberdeen Police Department,WA,17046
+WA0140100,Aberdeen Police Department,WA,18716
 WA0010000,Adams County Sheriff's Office,WA,10290
 WA0320600,Airway Heights Police Department,WA,12261
 WA0171400,Algona Police Department,WA,3265
@@ -13755,7 +13739,7 @@ WA0040000,Chelan County Sheriff's Office,WA,46198
 WA0320100,Cheney Police Department,WA,12547
 WA0330100,Chewelah Police Department,WA,2742
 WA0050000,Clallam County Sheriff's Office,WA,46129
-WA0060000,Clark County Sheriff's Office,WA,240306
+WA0060000,Clark County Sheriff's Office,WA,244784
 WA0020100,Clarkston Police Department,WA,7115
 WA0190200,Cle Elum Police Department,WA,3262
 WA0172500,Clyde Hill Police Department,WA,3166
@@ -13764,7 +13748,6 @@ WA0360200,College Place Police Department,WA,9816
 WA0070000,Columbia County Sheriff's Office,WA,4035
 WA0330200,Colville Police Department,WA,5029
 WA0110100,Connell Police Department,WA,4988
-WA0140600,Cosmopolis Police Department,WA,1670
 WA0240700,Coulee Dam Police Department,WA,1249
 WA0174800,Covington Police Department,WA,21747
 WA0080000,Cowlitz County Sheriff's Office,WA,51343
@@ -13819,7 +13802,6 @@ WA0180000,Kitsap County Sheriff's Office,WA,179142
 WA0190000,Kittitas County Sheriff's Office,WA,22849
 WA0190600,Kittitas Police Department,WA,1443
 WA0200000,Klickitat County Sheriff's Office,WA,17251
-WA0060600,La Center Police Department,WA,4478
 WA0340400,Lacey Police Department,WA,59124
 WA0172600,Lake Forest Park Police Department,WA,13196
 WA0311900,Lake Stevens Police Department,WA,41929
@@ -14626,7 +14608,7 @@ WY0140100,Lusk Police Department,WY,1371
 WY0210300,Lyman Police Department,WY,2204
 WY0130200,Mills Police Department,WY,4678
 WY0060300,Moorcroft Police Department,WY,1045
-WY0130000,Natrona County Sheriff's Office,WY,14010
+WY0130000,Natrona County Sheriff's Office,WY,10987
 WY0230100,Newcastle Police Department,WY,3353
 WY0140000,Niobrara County Sheriff's Office,WY,888
 WY0150000,Park County Sheriff's Office,WY,14327
