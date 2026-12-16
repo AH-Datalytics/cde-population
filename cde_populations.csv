@@ -54,7 +54,7 @@ AL0430100,Auburn Police Department,AL,85520
 AL0040000,Autauga County Sheriff's Office,AL,23071
 AL0060700,Baker Hill Police Department,AL,201
 AL0050000,Baldwin County Sheriff's Office,AL,115562
-AL0060000,Barbour County Sheriff's Office,AL,10210
+AL0060000,Barbour County Sheriff's Office,AL,8035
 AL0050100,Bay Minette Police Department,AL,8604
 AL0020600,Bayou La Batre Police Department,AL,2111
 AL0490700,Bear Creek Police Department,AL,1056
@@ -99,6 +99,7 @@ AL0020400,Citronelle Police Department,AL,3928
 AL0140100,Clanton Police Department,AL,9351
 AL0160000,Clarke County Sheriff's Office,AL,12082
 AL0170000,Clay County Sheriff's Office,AL,9828
+AL0060200,Clayton Police Department,AL,2175
 AL0180000,Cleburne County Sheriff's Office,AL,12100
 AL0080300,Cleveland Police Department,AL,1267
 AL0060300,Clio Police Department,AL,1183
@@ -177,6 +178,7 @@ AL0220100,Goodwater Police Department,AL,1246
 AL0540200,Gordo Police Department,AL,1542
 AL0380300,Gordon Police Department,AL,303
 AL0500500,Grant Police Department,AL,1068
+AL0011600,Graysville Police Department,AL,1840
 AL0350000,Greene County Sheriff's Office,AL,4401
 AL0360100,Greensboro Police Department,AL,2181
 AL0100100,Greenville Police Department,AL,6892
@@ -214,7 +216,7 @@ AL0160100,Jackson Police Department,AL,4416
 AL0620700,Jacksons Gap Police Department,AL,749
 AL0110200,Jacksonville Police Department,AL,14741
 AL0640100,Jasper Police Department,AL,14569
-AL0010000,Jefferson County Sheriff's Office,AL,147685
+AL0010000,Jefferson County Sheriff's Office,AL,145845
 AL0140300,Jemison Police Department,AL,3098
 AL0410700,Killen Police Department,AL,1043
 AL0012900,Kimberly Police Department,AL,4811
@@ -1366,7 +1368,7 @@ CO0530200,Del Norte Police Department,CO,1398
 CO0150000,Delta County Sheriff's Office,CO,17825
 CO0150100,Delta Police Department,CO,9851
 CODPD0000,Denver Police Department,CO,733212
-CO0590200,Dillon Police Department,CO,1000
+CO0590200,Dillon Police Department,CO,2375
 CO0410200,Dinosaur Police Department,CO,248
 CO0170000,Dolores County Sheriff's Office,CO,2507
 CO0180000,Douglas County Sheriff's Office,CO,231244
@@ -1428,7 +1430,6 @@ CO0300000,Jefferson County Sheriff's Office,CO,197128
 CO0621000,Johnstown Police Department,CO,21551
 CO0621900,Keenesburg Police Department,CO,2343
 CO0620900,Kersey Police Department,CO,1496
-CO0590600,Keystone Police Department,CO,1375
 CO0310000,Kiowa County Sheriff's Office,CO,1380
 CO0320000,Kit Carson County Sheriff's Office,CO,3927
 CO0250300,Kremmling Police Department,CO,1418
@@ -7982,13 +7983,12 @@ NH0060600,Bedford Police Department,NH,23960
 NH0010000,Belknap County Sheriff's Office,NH,0
 NH0010600,Belmont Police Department,NH,7450
 NH0060800,Bennington Police Department,NH,1510
-NH0040600,Berlin Police Department,NH,9210
+NH0040600,Berlin Police Department,NH,10570
 NH0051000,Bethlehem Police Department,NH,2566
 NH0070600,Boscawen Police Department,NH,4191
 NH0070800,Bow Police Department,NH,8435
 NH0071000,Bradford Police Department,NH,1738
 NH0080600,Brentwood Police Department,NH,4855
-NH0051200,Bridgewater Police Department,NH,1191
 NH0051400,Bristol Police Department,NH,3280
 NH0061000,Brookline Police Department,NH,5858
 NH0051600,Campton Police Department,NH,3456
@@ -8109,7 +8109,7 @@ NH0056200,Orford Police Department,NH,1237
 NH0022600,Ossipee Police Department,NH,4667
 NH0065200,Pelham Police Department,NH,14799
 NH0074200,Pembroke Police Department,NH,7660
-NH0065400,Peterborough Police Department,NH,8211
+NH0065400,Peterborough Police Department,NH,8378
 NH0056400,Piermont Police Department,NH,769
 NH0045200,Pittsburg Police Department,NH,845
 NH0074400,Pittsfield Police Department,NH,4158
